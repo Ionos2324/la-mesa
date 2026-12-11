@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://palenquehomemadecolombianfood.com/sitemap-index.xml
